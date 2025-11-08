@@ -1,0 +1,6 @@
+# Ficheiro do modelo de ML treinado
+bot_model.joblib
+
+# Ficheiros de cache do Python
+__pycache__/
+*.pyc

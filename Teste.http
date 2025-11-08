@@ -1,0 +1,55 @@
+### TESTE 1: Estabelecer o contexto "VPN"
+POST http://localhost:5000/
+Content-Type: application/json
+
+{
+    "type": "MESSAGE",
+    "message": {
+        "text": "@MeuBot minha vpn nao conecta",
+        "sender": {
+            "name": "users/1111111" 
+        }
+    }
+}
+
+### TESTE 2: Fazer pergunta ambígua (com o mesmo user_id)
+POST http://localhost:5000/
+Content-Type: application/json
+
+{
+    "type": "MESSAGE",
+    "message": {
+        "text": "@MeuBot como eu faço para instalar?",
+        "sender": {
+            "name": "users/1111111"
+        }
+    }
+}
+
+### TESTE 2: Fazer pergunta ambígua (com o mesmo user_id)
+POST http://localhost:5000/
+Content-Type: application/json
+
+{
+    "type": "MESSAGE",
+    "message": {
+        "text": "@MeuBot Minha conexão está ruim",
+        "sender": {
+            "name": "users/111011"
+        }
+    }
+}
+
+### Olá
+POST http://localhost:5000/
+Content-Type: application/json
+
+{
+    "type": "MESSAGE",
+    "message": {
+        "text": "@MeuBot Olá",
+        "sender": {
+            "name": "users/1111111"
+        }
+    }
+}
